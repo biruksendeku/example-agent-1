@@ -1,5 +1,7 @@
 # Study Buddy — a tiny local AI agent (beginner edition)
 
+[![tests](https://github.com/biruksendeku/example-agent-1/actions/workflows/tests.yml/badge.svg)](https://github.com/biruksendeku/example-agent-1/actions/workflows/tests.yml)
+
 > A deliberately small agent you can read in one sitting. It runs on **your
 > own computer** with **Ollama**, uses **tools**, and keeps **study notes**.
 > Built as a learning project for the Hugging Face course journey.
@@ -245,6 +247,8 @@ stops it from looping forever.
 example-agent-1/
 ├── .env.example          # copy to .env to change model/host/temperature
 ├── .gitignore            # keeps .venv, .env, and data/ out of Git
+├── .github/workflows/    # GitHub Actions: runs the tests on every push
+├── LICENSE               # MIT
 ├── README.md             # you are here
 ├── requirements.txt      # runtime dependencies (requests, python-dotenv)
 ├── requirements-dev.txt  # runtime + pytest
@@ -453,6 +457,10 @@ git log --oneline
 ```
 
 ```text
+ci: run tests on push and pull request
+chore: add MIT license
+docs: add deep dive, roadmap, glossary, and HF guide
+docs: write beginner-friendly README
 test: cover tools and agent loop with fake model
 feat: add interactive command-line chat
 feat: add tool-calling agent loop
@@ -460,6 +468,9 @@ feat: add safe beginner-friendly tools
 feat: add minimal Ollama chat client
 chore: scaffold project and central settings
 ```
+
+The newest commits appear at the top. Each one is a small, self-contained
+lesson, so you can read the project as a story instead of a single dump.
 
 Read a single commit with:
 
