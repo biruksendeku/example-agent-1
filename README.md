@@ -398,7 +398,7 @@ a second. That is also why they work in GitHub Actions.
 | `Model '...' is not installed` | Model missing | `ollama pull qwen2:7b` |
 | `python` not found | Python not on PATH | Reinstall Python and tick "Add to PATH", or use `py` |
 | Activation blocked in PowerShell | Execution policy | `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` |
-| Answers are slow | 7B model on CPU | Close other apps; try `qwen2:1.5b` or `llama3.2:3b` |
+| Answers are slow | 7B model on CPU | Close other apps; try `llama3.2:3b` (tool-capable and lighter) |
 | Model ignores tools | Small model / vague prompt | Say "Use the calculator tool"; lower temperature |
 | Agent loops | Step limit too high or bad tool result | Lower `AGENT_MAX_STEPS`; inspect the tool output |
 | Notes do not save | `data/` not writable | Check folder permissions; the app creates it automatically |
